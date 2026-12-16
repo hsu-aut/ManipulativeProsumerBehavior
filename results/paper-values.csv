@@ -1,0 +1,158 @@
+nr;paper_section;statement;paper_value;file;locator;file_value;note
+1;III-C;Selling threshold chosen on odd prosumers;4 ct/kWh;results/final-runs/l0-selection/selection.csv;"line 2; column delta_ct";4;
+2;III-C;Buying threshold chosen on odd prosumers;10 ct/kWh;results/final-runs/l0-selection/selection.csv;"line 3; column delta_ct";10;
+3;III-C;Selling thresholds reaching 95 % of best (flat optimum);3 and 4 ct/kWh;results/final-runs/l0-selection/selection.csv;"line 2; column tie";3 4;
+4;III-C;Buying thresholds reaching 95 % of best (flat optimum);9 and 10 ct/kWh;results/final-runs/l0-selection/selection.csv;"line 3; column tie";9 10;
+5;III-C;Buying threshold when chosen without autumn;11 ct/kWh;results/final-runs/l0-selection/units.csv;computed;0.0078496 (10 ct, best) / 0.0074748 (11 ct);"Rows group=odd, week in WINTER/SPRING/SUMMER: per variant ds=NN_db=NN mean of d_buy over all rows; best mean at NN=10 (0.0078496); largest NN with mean >= 95 % of best = 11 (0.0074748, 95.2 %)."
+6;IV-A;Median runtime of one simulated week;0.09 s;;;;"Measured runtime on the stated hardware (Intel i7-7700T, Java 21), median over the run summaries of the final runs; server logs not published."
+7;IV-A;Number of simulation calls;1287;;;1042 ... 245;"1042 calls of the final runs plus 245 calls with Δ = 4/10; from the run logs (not published)."
+8;IV-A;Total wall time of all calls;4.9 h;;;;"Measured wall time of all 1287 calls (17 523 s) on the stated hardware; server logs not published."
+9;IV-B;Gain of truthful bidding over MA, all weeks;0.552 EUR/week;results/final-runs/e1-e3-report/result.csv;"line 51; column mean";0.55156611;
+10;IV-B;Net energy costs of a prosumer under MA;17.7 EUR/week;results/final-runs/additional/net-energy-costs/week_costs.csv;computed;17.6507;Mean of net_cash_cost_eur over all 880 rows (22 prosumers x 10 seeds x 4 weeks).
+11;IV-B;Truthful gain as share of net energy costs;about 3 %;results/final-runs/e1-e3-report/result.csv + results/final-runs/additional/net-energy-costs/week_costs.csv;computed;0.55156611;mean of row variant=evb-ma, week=all, measure=s (result.csv) divided by mean of net_cash_cost_eur over all rows (week_costs.csv).
+12;IV-B;Context-aware gain on top of truthful bidding;0.042 EUR/week;results/final-runs/e1-e3-report/result.csv;"line 14; column mean";0.04216771;
+13;IV-B;Context-aware gain relative to truthful gain;one thirteenth;results/final-runs/e1-e3-report/result.csv;computed;0.55156611 / 0.04216771;mean of row variant=evb-ma, week=all, measure=s divided by mean of row variant=ds=04_db=10, week=all, measure=d.
+14;IV-B;Context-aware gain per year;2 EUR per year;results/final-runs/e1-e3-report/result.csv;computed;0.04216771;mean of row variant=ds=04_db=10, week=all, measure=d times 52.
+15;IV-B;Share of active intervals manipulated, context-aware;11.5 %;results/final-runs/e1-e3-report/units.csv;computed;53671/466213 = 0.115;Rows variant=ds=04_db=10: (sum manip_Sell + sum manip_Buy) / (sum active_Sell + sum active_Buy) = 53671 / 466213.
+16;IV-B;Gain of unseen (even) prosumers;0.041 EUR/week;results/final-runs/e1-e3-report/units.csv;computed;+0.0411;Rows variant=ds=04_db=10, household with even number (P02, P04, ..., P22): per household mean of d over seeds and weeks, then mean over the 11 households.
+17;IV-B;Unseen prosumers, lower interval bound;0.019;results/final-runs/e1-e3-report/units.csv;computed;+0.0193;"Lower bound for nr 16. Bounds: 95 % bootstrap over households, 10 000 resamples, seeds averaged first; bounds depend on the random stream."
+18;IV-B;Unseen prosumers, upper interval bound;0.066;results/final-runs/e1-e3-report/units.csv;computed;+0.0662;"Upper bound for nr 16. Bounds: 95 % bootstrap over households, 10 000 resamples, seeds averaged first; bounds depend on the random stream."
+19;IV-B;Gain of prosumers used for threshold choice (odd);0.043 EUR/week;results/final-runs/e1-e3-report/units.csv;computed;+0.0433;As nr 16, households with odd number (P01, P03, ..., P21).
+20;IV-B;Threshold-choice prosumers, lower interval bound;0.021;results/final-runs/e1-e3-report/units.csv;computed;+0.0210;"Lower bound for nr 19. Bounds: 95 % bootstrap over households, 10 000 resamples, seeds averaged first; bounds depend on the random stream."
+21;IV-B;Threshold-choice prosumers, upper interval bound;0.068;results/final-runs/e1-e3-report/units.csv;computed;+0.0675;"Upper bound for nr 19. Bounds: 95 % bootstrap over households, 10 000 resamples, seeds averaged first; bounds depend on the random stream."
+22;IV-B;Sellers at pmin never manipulated when selling;never (three sellers);results/final-runs/e4-groups/households.csv;"line 8, 15, 22; column share_manip_sell";0.00000000 (all three);
+23;IV-B;Selling intervals manipulated, no battery, FiT 7.78 (low end);40 %;results/final-runs/e4-groups/households.csv;"line 14; column share_manip_sell";0.39803244;
+24;IV-B;Selling intervals manipulated, no battery, FiT 7.78 (high end);50 %;results/final-runs/e4-groups/households.csv;"line 21; column share_manip_sell";0.50036109;
+25;IV-B;Battery prosumers' local selling share without P07;less than 2 %;results/final-runs/e4-groups/households.csv;computed;sum 0.0159898;Rows variant=ds=04_db=10, household P01-P06 and P08-P10: sum of market_share.
+26;IV-B;Battery prosumers' share of manipulated selling intervals;1.0 %;results/final-runs/e4-groups/groups.csv;"line 2; column share_manip_sell";0.00982546;
+27;IV-B;Consumers as buyers, gain (low end, without HP);0.045 EUR/week;results/final-runs/l6-comparison/result.csv;"line 5; column mean";0.04452055;
+28;IV-B;Consumers as buyers, gain (high end, with HP);0.056 EUR/week;results/final-runs/l6-comparison/result.csv;"line 2; column mean";0.05647926;
+29;IV-B;Consumers' gain per kWh bought locally;about 0.2 ct;results/final-runs/l6-comparison/result.csv;"line 4, 7; column mean";0.20633227 / 0.22267970;
+30;IV-B;Allocation term, single context-aware manipulator;0.106 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;0.1060;Mean of allocation_per_head over all rows behavior=price_condition, k=1 (22 households x 10 seeds x 4 seasons).
+31;IV-B;Deviation term, single context-aware manipulator;-0.063 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;-0.0632;Mean of quantity_per_head over all rows behavior=price_condition, k=1.
+32;IV-B;Price term, single context-aware manipulator;-0.001 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;-0.0006;Mean of price_per_head over all rows behavior=price_condition, k=1.
+33;IV-B;Clearing price drop, all 22 context-aware vs truthful;less than 0.1 ct/kWh;results/final-runs/e6-collusion/runs.csv;computed;0.1586 / 0.1580;Rows behavior=price_condition, k=22: (mean of rp_eg - mean of rp_man) x 100 in ct/kWh (0.158642 - 0.158048).
+34;IV-B;Withholding 25 % without errors: allocation loss / price gain;6 to 31;results/final-runs/e5-l3/units.csv;computed;"0.0126/-0.3899; 0.0461/-0.4484; 0.0139/-0.2397; 0.0716/-0.4162";"Rows config=without, role=sell, share=0.25, per week: -(mean of allocation) / (mean of price); min and max over the four weeks."
+35;IV-B;Withholding 25 % with errors, gain low end (autumn);0.07 EUR/week;results/final-runs/e5-l3/result.csv;"line 56; column mean";0.065878;
+36;IV-B;Withholding 25 % with errors, gain high end (summer);0.24 EUR/week;results/final-runs/e5-l3/result.csv;"line 54; column mean";0.239733;
+37;IV-B;Withholding 25 % with errors, loss in winter;0.21 EUR/week;results/final-runs/e5-l3/result.csv;"line 50; column mean";-0.211976;
+38;IV-B;Withholding 50 % with errors lost in most weeks;most weeks;results/final-runs/e5-l3/result.csv;"line 58, 60, 62, 64; column mean";-0.552505 / -0.112681 / 0.065576 / -0.238006;
+39;IV-B;Withholding 100 % with errors lost in all weeks;all weeks;results/final-runs/e5-l3/result.csv;"line 66, 68, 70, 72; column mean";-1.330234 / -1.086089 / -0.548721 / -1.253815;
+40;IV-B;Withholding buyers' gain, low end;0.001 EUR/week;results/final-runs/e5-l3/result.csv;"line 92; column mean";0.001262;
+41;IV-B;Withholding buyers' gain, high end;0.048 EUR/week;results/final-runs/e5-l3/result.csv;"line 90; column mean";0.047962;
+42;IV-B;Share of allocation gain taken by deviation costs;about 60 %;results/final-runs/e6-collusion/runs.csv;computed;0.1060 / -0.0632;Rows behavior=price_condition, k=1: -(mean of quantity_per_head) / (mean of allocation_per_head).
+43;Table II;Winter: truthful vs. MA;+0.608;results/final-runs/e1-e3-report/result.csv;"line 47; column mean";0.60769969;
+44;Table II;Winter: context-aware vs. truthful;-0.0005;results/final-runs/e1-e3-report/result.csv;"line 2; column mean";-0.00051350;
+45;Table II;Winter: static vs. truthful;-0.384;results/final-runs/e1-e3-report/result.csv;"line 17; column mean";-0.38394194;
+46;Table II;Winter: difference context-aware minus static;+0.383;results/final-runs/e1-e3-report/result.csv;"line 20; column mean";0.38342844;
+47;Table II;Spring: truthful vs. MA;+0.573;results/final-runs/e1-e3-report/result.csv;"line 48; column mean";0.57254761;
+48;Table II;Spring: context-aware vs. truthful;+0.071;results/final-runs/e1-e3-report/result.csv;"line 5; column mean";0.07083064;
+49;Table II;Spring: static vs. truthful;-0.974;results/final-runs/e1-e3-report/result.csv;"line 23; column mean";-0.97380957;
+50;Table II;Spring: difference context-aware minus static;+1.045;results/final-runs/e1-e3-report/result.csv;"line 26; column mean";1.04464021;
+51;Table II;Summer: truthful vs. MA;+0.441;results/final-runs/e1-e3-report/result.csv;"line 49; column mean";0.44148972;
+52;Table II;Summer: context-aware vs. truthful;+0.089;results/final-runs/e1-e3-report/result.csv;"line 8; column mean";0.08917909;
+53;Table II;Summer: static vs. truthful;-1.088;results/final-runs/e1-e3-report/result.csv;"line 29; column mean";-1.08796313;
+54;Table II;Summer: difference context-aware minus static;+1.177;results/final-runs/e1-e3-report/result.csv;"line 32; column mean";1.17714222;
+55;Table II;Autumn: truthful vs. MA;+0.585;results/final-runs/e1-e3-report/result.csv;"line 50; column mean";0.58452744;
+56;Table II;Autumn: context-aware vs. truthful;+0.009;results/final-runs/e1-e3-report/result.csv;"line 11; column mean";0.00917463;
+57;Table II;Autumn: static vs. truthful;-0.184;results/final-runs/e1-e3-report/result.csv;"line 35; column mean";-0.18365989;
+58;Table II;Autumn: difference context-aware minus static;+0.193;results/final-runs/e1-e3-report/result.csv;"line 38; column mean";0.19283451;
+59;Table II;All: truthful vs. MA;+0.552;results/final-runs/e1-e3-report/result.csv;"line 51; column mean";0.55156611;
+60;Table II;All: context-aware vs. truthful;+0.042;results/final-runs/e1-e3-report/result.csv;"line 14; column mean";0.04216771;
+61;Table II;All: static vs. truthful;-0.657;results/final-runs/e1-e3-report/result.csv;"line 41; column mean";-0.65734363;
+62;Table II;All: difference context-aware minus static;+0.700;results/final-runs/e1-e3-report/result.csv;"line 44; column mean";0.69951135;
+63;Table II;All: truthful interval lower bound;0.290;results/final-runs/e1-e3-report/result.csv;"line 51; column lower_bound";0.29022844;
+64;Table II;All: truthful interval upper bound;0.835;results/final-runs/e1-e3-report/result.csv;"line 51; column upper_bound";0.83498582;
+65;Table II;All: context-aware interval lower bound;0.026;results/final-runs/e1-e3-report/result.csv;"line 14; column lower_bound";0.02616134;
+66;Table II;All: context-aware interval upper bound;0.060;results/final-runs/e1-e3-report/result.csv;"line 14; column upper_bound";0.05956223;
+67;Table II;All: static interval lower bound;-0.749;results/final-runs/e1-e3-report/result.csv;"line 41; column lower_bound";-0.74888939;
+68;Table II;All: static interval upper bound;-0.549;results/final-runs/e1-e3-report/result.csv;"line 41; column upper_bound";-0.54884872;
+69;Table II;All: difference interval lower bound;0.584;results/final-runs/e1-e3-report/result.csv;"line 44; column lower_bound";0.58432355;
+70;Table II;All: difference interval upper bound;0.797;results/final-runs/e1-e3-report/result.csv;"line 44; column upper_bound";0.79735717;
+71;Table II;Selling part, context-aware;+0.035;results/final-runs/e1-e3-report/result.csv;"line 16; column mean";0.03468673;
+72;Table II;Selling part, static;-0.553;results/final-runs/e1-e3-report/result.csv;"line 43; column mean";-0.55288054;
+73;Table II;Selling part, difference;+0.588;results/final-runs/e1-e3-report/result.csv;"line 46; column mean";0.58756727;
+74;Table II;Buying part, context-aware;+0.007;results/final-runs/e1-e3-report/result.csv;"line 15; column mean";0.00748098;
+75;Table II;Buying part, static;-0.104;results/final-runs/e1-e3-report/result.csv;"line 42; column mean";-0.10446310;
+76;Table II;Buying part, difference;+0.112;results/final-runs/e1-e3-report/result.csv;"line 45; column mean";0.11194408;
+77;IV-C;Static: share of active intervals manipulated;85 %;results/final-runs/e1-e3-report/units.csv;computed;398332/466213 = 0.854;Rows variant=always: (sum manip_Sell + sum manip_Buy) / (sum active_Sell + sum active_Buy) = 398332 / 466213.
+78;IV-C;Static gain without forecast errors (L2);gained (> 0);results/final-runs/e2-pv-error/evaluation.csv;"line 11; column gain_manipulation_eur_mean";0.074289;
+79;IV-C;Static mean negative from sigma_PV 2.5 %;2.5 %;results/final-runs/e2-pv-error/evaluation.csv;"line 16; column gain_manipulation_eur_mean";-0.017777;
+80;IV-C;Static loss at 20 % without load error, smaller than Table II;smaller than 0.657;results/final-runs/e2-pv-error/evaluation.csv;"line 31; column gain_manipulation_eur_mean";-0.549673;
+81;IV-C;Static allocation term with Table II errors;0.072 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;0.0721;Mean of allocation_per_head over all rows behavior=always, k=1.
+82;IV-C;Context-aware allocation term (comparison);0.106 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;0.1060;Same as nr 30.
+83;IV-C;Context-aware gain at sigma_PV 15 %;0.053 EUR/week;results/sensitivity/report-pv15/result.csv;"line 38; column mean";0.05346104;
+84;IV-C;sigma_PV 15 %, lower interval bound;0.033;results/sensitivity/report-pv15/result.csv;"line 38; column lower_bound";0.03294535;
+85;IV-C;sigma_PV 15 %, upper interval bound;0.076;results/sensitivity/report-pv15/result.csv;"line 38; column upper_bound";0.07580465;
+86;IV-C;Context-aware gain at sigma_PV 10 %;0.067 EUR/week;results/sensitivity/report-pv10/result.csv;"line 38; column mean";0.06668374;
+87;IV-C;sigma_PV 10 %, lower interval bound;0.041;results/sensitivity/report-pv10/result.csv;"line 38; column lower_bound";0.04061959;
+88;IV-C;sigma_PV 10 %, upper interval bound;0.095;results/sensitivity/report-pv10/result.csv;"line 38; column upper_bound";0.09473194;
+89;IV-C;Context-aware gain with halved load error;0.048 EUR/week;results/sensitivity/report-sl25/result.csv;"line 38; column mean";0.04783667;
+90;IV-C;Halved load error, lower interval bound;0.028;results/sensitivity/report-sl25/result.csv;"line 38; column lower_bound";0.02760536;
+91;IV-C;Halved load error, upper interval bound;0.070;results/sensitivity/report-sl25/result.csv;"line 38; column upper_bound";0.06958876;
+92;IV-C;Quantity condition z=1 changes gain;less than 0.001 EUR/week;results/final-runs/e9-quantity_condition/result.csv;"line 6; column mean";0.00001174;
+93;IV-C;Quantity condition z=2 changes gain;less than 0.001 EUR/week;results/final-runs/e9-quantity_condition/result.csv;"line 26; column mean";0.00065026;
+94;IV-C;Manipulated asks below own limit on average;0.27 ct/kWh;results/final-runs/e1-e3-report/units.csv;computed;+0.267;Rows variant=ds=04_db=10: sum of distance_Sell / sum of manip_Sell (distance_* is summed per unit).
+95;IV-C;Manipulated bids above own limit on average;0.86 ct/kWh;results/final-runs/e1-e3-report/units.csv;computed;+0.864;Rows variant=ds=04_db=10: sum of distance_Buy / sum of manip_Buy.
+96;IV-C;Non-manipulating asks at corridor edge;7.6 %;results/final-runs/e7-distinction/result.csv;"line 36; column mean";0.07573036;
+97;IV-C;Non-manipulating bids at corridor edge;11.9 %;results/final-runs/e7-distinction/result.csv;"line 46; column mean";0.11923479;
+98;IV-C;Manipulated bids with strongly deviating quantity;37 %;results/final-runs/e7-distinction/result.csv;"line 212; column mean";0.37239422;
+99;IV-C;Manipulated asks with strongly deviating quantity;22 %;results/final-runs/e7-distinction/result.csv;"line 181; column mean";0.22247755;
+100;IV-C;Non-manipulating bids with strongly deviating quantity;9 %;results/final-runs/e7-distinction/result.csv;"line 274; column mean";0.09399903;
+101;IV-C;Non-manipulating asks with strongly deviating quantity;14 %;results/final-runs/e7-distinction/result.csv;"line 243; column mean";0.13706495;
+102;IV-C;Strongly deviating non-manipulated vs manipulated orders;factor 117;results/final-runs/e7-distinction/result.csv;computed;404250 + 1248658 / 8721 + 5383;"table=crosstab, variant=ds=04_db=10, week=all: (class=E, measure=alarm_no_conspicuous_yes, sell + buy) / (class=M, measure=alarm_yes_conspicuous_yes, sell + buy); column mean."
+103;IV-C;Operator knowing tariffs detects every price manipulation;every (100 %);results/final-runs/e7-distinction/result.csv;"line 2, 3; column mean";1.00000000 / 1.00000000;
+104;IV-C;Operator knowing tariffs has no false alarm;no false alarm (0);results/final-runs/e7-distinction/result.csv;"line 4, 5; column mean";0.00000000 / 0.00000000;
+105;IV-D;Gain per context-aware manipulator at k=22 less than half;less than half;results/final-runs/e6-collusion/groups.csv + results/final-runs/e1-e3-report/result.csv;computed;0.018361;da_per_head of row behavior=price_condition, k=22 (groups.csv) divided by mean of row variant=ds=04_db=10, week=all, measure=d (result.csv).
+106;IV-D;Collusion effect at k=22;-0.52 EUR/week;results/final-runs/e6-collusion/groups.csv;"line 47; column k_a";-0.523751;
+107;IV-D;Collusion effect k=22, lower interval bound;-0.75;results/final-runs/e6-collusion/runs.csv;computed;-0.7471;"Rows behavior=price_condition, k=22: k_a; 95 % t-interval over the ten seed means (seed mean = mean over all rows of that seed); lower bound."
+108;IV-D;Collusion effect k=22, upper interval bound;-0.30;results/final-runs/e6-collusion/runs.csv;computed;-0.3004;As nr 107, upper bound.
+109;IV-D;Collusion intervals exclude zero from k=3 on;from three manipulators;results/final-runs/e6-collusion/runs.csv;computed;[-0.0241, -0.0120];"Rows behavior=price_condition, per k=2..10, 22: 95 % t-interval over the ten seed means (seed mean = mean over all rows of that seed); of k_a; k=2 includes zero [-0.0145, 0.0028], all k>=3 exclude it."
+110;IV-D;Allocation term per manipulator at k=22;0.049 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;0.049473;Mean of allocation_per_head over all rows behavior=price_condition, k=22.
+111;IV-D;Welfare intervals exclude zero at k=4, 9, 10, 22;k=4, 9, 10, 22;results/final-runs/e6-collusion/runs.csv;computed;"[-0.0860,-0.0382]; [-0.1874,-0.0007]; [-0.2593,-0.0182]; [-0.7789,-0.6073]";"Rows behavior=price_condition, per k=1..10, 22: 95 % t-interval over the ten seed means (seed mean = mean over all rows of that seed); of dw_eg; intervals excluding zero at k=4, 9, 10, 22."
+112;IV-D;Others' total FGP loss at k=22;1.10 EUR/week;results/final-runs/additional/welfare-decomposition-k/key_figures.csv;"line 2531; column mean";-1.097042;
+113;IV-D;FGP loss per consumer at k=22;0.10 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;-0.0997;Mean of others_eg_per_hh over all rows behavior=price_condition, k=22 (= others_eg / 11).
+114;IV-D;Group gain at k=22;0.40 EUR/week;results/final-runs/additional/welfare-decomposition-k/key_figures.csv;"line 2476; column mean";0.403938;
+115;IV-D;Welfare change at k=22;-0.69 EUR/week;results/final-runs/additional/welfare-decomposition-k/key_figures.csv;"line 2421; column mean";-0.693103;
+116;IV-D;Welfare k=22, lower interval bound;-0.78;results/final-runs/e6-collusion/runs.csv;computed;-0.7789;"Rows behavior=price_condition, k=22: dw_eg; 95 % t-interval over the ten seed means (seed mean = mean over all rows of that seed); lower bound."
+117;IV-D;Welfare k=22, upper interval bound;-0.61;results/final-runs/e6-collusion/runs.csv;computed;-0.6073;As nr 116, upper bound.
+118;IV-D;Static groups raise welfare, low end;1.9 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;+1.9435;"Rows behavior=always: mean of dw_eg per k (1..10, 22); minimum over k (k=1)."
+119;IV-D;Static groups raise welfare, high end;4.7 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;+4.7321;"As nr 118; maximum over k (k=7)."
+120;IV-D;Static deviation costs per manipulator, k=1;0.73 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;-0.7284;Mean of quantity_per_head over all rows behavior=always, k=1.
+121;IV-D;Static deviation costs per manipulator, k=22;0.06 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;-0.0623;Mean of quantity_per_head over all rows behavior=always, k=22.
+122;IV-D;Single static manipulator: others' FGP, spring;4.6 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;4.6376;Mean of others_eg over rows behavior=always, k=1, season=Spring.
+123;IV-D;Single static manipulator: others' FGP, summer;4.0 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;3.9744;Mean of others_eg over rows behavior=always, k=1, season=Summer.
+124;IV-D;Single static manipulator: others' FGP, winter;1.5 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;1.4737;Mean of others_eg over rows behavior=always, k=1, season=Winter.
+125;IV-D;Single static manipulator: others' FGP, autumn;0.3 EUR/week;results/final-runs/e6-collusion/runs.csv;computed;0.3179;Mean of others_eg over rows behavior=always, k=1, season=Autumn.
+126;IV-D;Mean clearing price without manipulation, spring;13.2 ct/kWh;results/final-runs/e8-composition/result.csv;"line 8; column mean";0.13207113;
+127;IV-D;Mean clearing price without manipulation, summer;14.2 ct/kWh;results/final-runs/e8-composition/result.csv;"line 14; column mean";0.14172135;
+128;IV-D;Mean clearing price without manipulation, winter;35.7 ct/kWh;results/final-runs/e8-composition/result.csv;"line 2; column mean";0.35691964;
+129;IV-D;Mean clearing price without manipulation, autumn;24.9 ct/kWh;results/final-runs/e8-composition/result.csv;"line 20; column mean";0.24867070;
+130;IV-D;Context-aware gain at 28:5;0.089 EUR/week;results/final-runs/e8-composition/result.csv;"line 389; column mean";0.08922437;
+131;IV-D;Context-aware gain at 22:11;0.042 EUR/week;results/final-runs/e8-composition/result.csv;"line 29; column mean";0.04216769;
+132;IV-D;Context-aware gain at 16:17;0.020 EUR/week;results/final-runs/e8-composition/result.csv;"line 149; column mean";0.02005540;
+133;IV-D;Context-aware gain at 11:22;0.062 EUR/week;results/final-runs/e8-composition/result.csv;"line 269; column mean";0.06219779;
+134;IV-D;Mean clearing price range, low end (28:5);20.2 ct/kWh;results/final-runs/e8-composition/result.csv;"line 386; column mean";0.20213647;
+135;IV-D;Mean clearing price range, high end (11:22);27.8 ct/kWh;results/final-runs/e8-composition/result.csv;"line 266; column mean";0.27757343;
+136;IV-D;Mean clearing price at 5:28;34.3 ct/kWh;results/final-runs/e8-composition/result.csv;"line 506; column mean";0.34325470;
+137;IV-D;Context-aware loss at 5:28;0.008 EUR/week;results/final-runs/e8-composition/result.csv;"line 509; column mean";-0.00792717;
+138;IV-D;Context-aware allocation term at 5:28 vanished;vanished (about 0);results/final-runs/additional/decomposition-by-composition/decomposition.csv;computed;0.000082;Row composition=z4 (5:28), behavior=price_condition, week=all: allocation.
+139;IV-D;Context-aware price term at 5:28 slightly negative;slightly negative;results/final-runs/additional/decomposition-by-composition/decomposition.csv;computed;-0.007461;Row composition=z4 (5:28), behavior=price_condition, week=all: price.
+140;IV-D;Static loss at 5:28;0.06 EUR/week;results/final-runs/e8-composition/result.csv;"line 510; column mean";-0.05995328;
+141;IV-D;Static loss at 16:17;0.95 EUR/week;results/final-runs/e8-composition/result.csv;"line 150; column mean";-0.95452616;
+142;IV-D;Static allocation term at 16:17 about zero;about zero;results/final-runs/additional/decomposition-by-composition/decomposition.csv;computed;-0.006980;Row composition=z1 (16:17), behavior=always, week=all: allocation.
+143;IV-D;Static deviation costs at 16:17 highest;highest;results/final-runs/additional/decomposition-by-composition/decomposition.csv;computed;-0.940102;"Rows behavior=always, week=all: quantity per composition; most negative at z1 (16:17)."
+144;IV-D;Clearing price drop at k=22;0.06 ct/kWh;results/final-runs/e6-collusion/runs.csv;computed;0.1586 / 0.1580;Same as nr 33.
+145;IV-D;Additional purchases of manipulators at k=22;9.5 kWh/week;results/final-runs/additional/welfare-decomposition-k/key_figures.csv;"line 111; column mean";9.511035;
+146;IV-D;Share of additional purchases beyond demand;a quarter;results/final-runs/additional/welfare-decomposition-k/key_figures.csv;computed;+0.2513;Rows k=22, week=all: mean of key_figure=k063_c_d_overbuy divided by mean of key_figure=k063_c_d_allocated.
+147;IV-D;Unconsumed energy share of welfare loss at k=22;two thirds;results/final-runs/additional/welfare-decomposition-k/key_figures.csv;computed;-0.461294 / -0.693103;Rows k=22, week=all: mean of key_figure=z34_all divided by mean of key_figure=a_dW_eg.
+148;IV-D;Local volume rise, single static manipulator, spring;18.6 kWh/week;results/final-runs/additional/static-ask-at-pmin/key_figures.csv;"line 43; column value";18.645684;
+149;IV-D;Local volume rise, single static manipulator, summer;16.3 kWh/week;results/final-runs/additional/static-ask-at-pmin/key_figures.csv;"line 44; column value";16.308263;
+150;IV-D;Share of rise within 0.5 ct of pmin;84 %;results/final-runs/additional/static-ask-at-pmin/key_figures.csv;"line 133, 134; column value";0.840164 / 0.839623;
+151;IV-D;Served share of bid quantity before (MA reference);about 0.6;results/final-runs/additional/static-ask-at-pmin/key_figures.csv;"line 73, 74; column value";0.606545 / 0.603046;
+152;IV-D;Served share of bid quantity with static manipulator;about 0.8;results/final-runs/additional/static-ask-at-pmin/key_figures.csv;"line 108, 109; column value";0.829678 / 0.818084;
+153;V;Truthful bidding gain over MA;0.552 EUR/week;results/final-runs/e1-e3-report/result.csv;"line 51; column mean";0.55156611;
+154;V;Truthful plus context-aware gain over MA;0.594 EUR/week;results/final-runs/e1-e3-report/result.csv;computed;0.5937;mean of row variant=evb-ma, week=all, measure=s plus mean of row variant=ds=04_db=10, week=all, measure=d.
+155;V;Static manipulation loss;0.657 EUR/week;results/final-runs/e1-e3-report/result.csv;"line 41; column mean";-0.65734363;
+156;V;Context-aware gain;0.042 EUR/week;results/final-runs/e1-e3-report/result.csv;"line 14; column mean";0.04216771;
+157;V;Compositions in which context-aware agent gained;four of five;results/final-runs/e8-composition/result.csv;computed;0.0892 / 0.0422 / 0.0201 / 0.0622 / -0.0079;Rows group=total, week=all, measure=d: count of compositions z0-z4 with mean > 0 (z4 = 5:28 negative).

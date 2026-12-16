@@ -1,0 +1,181 @@
+config;season;denominator;size;mean_gain_eur;mean_denominator_eur;percent;ci_lo;ci_hi
+sL0;Winter;utility_eur;gain_eur;0.443445;0.774215;57.276706;45.906298;68.647114
+sL0;Winter;utility_eur;gain_strategic_eur;0.652595;0.774215;84.291188;78.972703;89.609672
+sL0;Winter;utility_eur;gain_manipulation_eur;-0.209150;0.774215;-27.014477;-34.160840;-19.868114
+sL0;Winter;costs_eur;gain_eur;0.443445;56.452684;0.785516;0.623977;0.947055
+sL0;Winter;costs_eur;gain_strategic_eur;0.652595;56.452684;1.156003;1.081356;1.230650
+sL0;Winter;costs_eur;gain_manipulation_eur;-0.209150;56.452684;-0.370487;-0.464550;-0.276425
+sL0;Spring;utility_eur;gain_eur;0.270550;0.771107;35.085887;17.883382;52.288391
+sL0;Spring;utility_eur;gain_strategic_eur;0.737063;0.771107;95.584969;90.407755;100.762183
+sL0;Spring;utility_eur;gain_manipulation_eur;-0.466513;0.771107;-60.499086;-81.510683;-39.487489
+sL0;Spring;costs_eur;gain_eur;0.270550;1.217884;22.214750;9.188615;35.240885
+sL0;Spring;costs_eur;gain_strategic_eur;0.737063;1.217884;60.519952;55.173925;65.865978
+sL0;Spring;costs_eur;gain_manipulation_eur;-0.466513;1.217884;-38.305204;-48.317686;-28.292722
+sL0;Summer;utility_eur;gain_eur;0.117796;0.329987;35.697106;5.171191;66.223021
+sL0;Summer;utility_eur;gain_strategic_eur;0.449829;0.329987;136.317116;126.326450;146.307782
+sL0;Summer;utility_eur;gain_manipulation_eur;-0.332033;0.329987;-100.620020;-138.151871;-63.088169
+sL0;Summer;costs_eur;gain_eur;0.117796;-4.141052;-2.844588;-5.459079;-0.230096
+sL0;Summer;costs_eur;gain_strategic_eur;0.449829;-4.141052;-10.862673;-11.413738;-10.311608
+sL0;Summer;costs_eur;gain_manipulation_eur;-0.332033;-4.141052;8.018086;5.545779;10.490393
+sL0;Autumn;utility_eur;gain_eur;0.662629;0.849348;78.016162;71.312018;84.720306
+sL0;Autumn;utility_eur;gain_strategic_eur;0.698797;0.849348;82.274520;78.466161;86.082880
+sL0;Autumn;utility_eur;gain_manipulation_eur;-0.036168;0.849348;-4.258356;-7.971978;-0.544734
+sL0;Autumn;costs_eur;gain_eur;0.662629;16.262155;4.074669;3.414239;4.735099
+sL0;Autumn;costs_eur;gain_strategic_eur;0.698797;16.262155;4.297077;3.787041;4.807113
+sL0;Autumn;costs_eur;gain_manipulation_eur;-0.036168;16.262155;-0.222408;-0.401071;-0.043745
+sL0;all weeks;utility_eur;gain_eur;0.373605;0.681164;54.847971;48.149302;61.546640
+sL0;all weeks;utility_eur;gain_strategic_eur;0.634571;0.681164;93.159732;90.257823;96.061642
+sL0;all weeks;utility_eur;gain_manipulation_eur;-0.260966;0.681164;-38.311761;-45.292939;-31.330583
+sL0;all weeks;costs_eur;gain_eur;0.373605;17.447918;2.141258;1.810670;2.471845
+sL0;all weeks;costs_eur;gain_strategic_eur;0.634571;17.447918;3.636944;3.476394;3.797494
+sL0;all weeks;costs_eur;gain_manipulation_eur;-0.260966;17.447918;-1.495686;-1.721596;-1.269777
+pv0;Winter;utility_eur;gain_eur;0.654124;0.854703;76.532238;71.387141;81.677335
+pv0;Winter;utility_eur;gain_strategic_eur;0.711294;0.854703;83.221125;77.975306;88.466943
+pv0;Winter;utility_eur;gain_manipulation_eur;-0.057170;0.854703;-6.688887;-7.056245;-6.321530
+pv0;Winter;costs_eur;gain_eur;0.654124;56.372196;1.160365;1.105602;1.215129
+pv0;Winter;costs_eur;gain_strategic_eur;0.711294;56.372196;1.261781;1.208852;1.314710
+pv0;Winter;costs_eur;gain_manipulation_eur;-0.057170;56.372196;-0.101415;-0.105598;-0.097233
+pv0;Spring;utility_eur;gain_eur;0.972777;0.979497;99.313924;97.603119;101.024728
+pv0;Spring;utility_eur;gain_strategic_eur;0.899582;0.979497;91.841222;90.287549;93.394895
+pv0;Spring;utility_eur;gain_manipulation_eur;0.073195;0.979497;7.472694;6.853154;8.092234
+pv0;Spring;costs_eur;gain_eur;0.972777;1.009494;96.362818;94.186071;98.539565
+pv0;Spring;costs_eur;gain_strategic_eur;0.899582;1.009494;89.112167;87.129414;91.094920
+pv0;Spring;costs_eur;gain_manipulation_eur;0.073195;1.009494;7.250644;6.637796;7.863491
+pv0;Summer;utility_eur;gain_eur;0.773768;0.483985;159.874550;158.568860;161.180239
+pv0;Summer;utility_eur;gain_strategic_eur;0.519980;0.483985;107.437327;105.800351;109.074302
+pv0;Summer;utility_eur;gain_manipulation_eur;0.253788;0.483985;52.437214;51.655958;53.218469
+pv0;Summer;costs_eur;gain_eur;0.773768;-4.295049;-18.015349;-18.159940;-17.870758
+pv0;Summer;costs_eur;gain_strategic_eur;0.519980;-4.295049;-12.106498;-12.295969;-11.917026
+pv0;Summer;costs_eur;gain_manipulation_eur;0.253788;-4.295049;-5.908850;-5.990046;-5.827653
+pv0;Autumn;utility_eur;gain_eur;0.776715;0.949289;81.820698;80.494239;83.147158
+pv0;Autumn;utility_eur;gain_strategic_eur;0.749373;0.949289;78.940424;77.637232;80.243615
+pv0;Autumn;utility_eur;gain_manipulation_eur;0.027342;0.949289;2.880272;2.576402;3.184142
+pv0;Autumn;costs_eur;gain_eur;0.776715;16.162215;4.805745;4.744385;4.867104
+pv0;Autumn;costs_eur;gain_strategic_eur;0.749373;16.162215;4.636571;4.577495;4.695648
+pv0;Autumn;costs_eur;gain_manipulation_eur;0.027342;16.162215;0.169173;0.151178;0.187168
+pv0;all weeks;utility_eur;gain_eur;0.794346;0.816868;97.242813;95.322900;99.162726
+pv0;all weeks;utility_eur;gain_strategic_eur;0.720057;0.816868;88.148480;86.448924;89.848037
+pv0;all weeks;utility_eur;gain_manipulation_eur;0.074289;0.816868;9.094328;8.812166;9.376490
+pv0;all weeks;costs_eur;gain_eur;0.794346;17.312214;4.588355;4.531273;4.645437
+pv0;all weeks;costs_eur;gain_strategic_eur;0.720057;17.312214;4.159243;4.108011;4.210476
+pv0;all weeks;costs_eur;gain_manipulation_eur;0.074289;17.312214;0.429111;0.418760;0.439463
+pv2_5;Winter;utility_eur;gain_eur;0.596716;0.838164;71.193149;65.182474;77.203824
+pv2_5;Winter;utility_eur;gain_strategic_eur;0.695480;0.838164;82.976592;77.628816;88.324368
+pv2_5;Winter;utility_eur;gain_manipulation_eur;-0.098765;0.838164;-11.783439;-13.956490;-9.610389
+pv2_5;Winter;costs_eur;gain_eur;0.596716;56.388735;1.058218;0.984276;1.132160
+pv2_5;Winter;costs_eur;gain_strategic_eur;0.695480;56.388735;1.233367;1.177998;1.288737
+pv2_5;Winter;costs_eur;gain_manipulation_eur;-0.098765;56.388735;-0.175150;-0.206734;-0.143565
+pv2_5;Spring;utility_eur;gain_eur;0.733695;0.914959;80.188904;75.564849;84.812960
+pv2_5;Spring;utility_eur;gain_strategic_eur;0.807578;0.914959;88.263942;86.336428;90.191456
+pv2_5;Spring;utility_eur;gain_manipulation_eur;-0.073883;0.914959;-8.075036;-12.274063;-3.876010
+pv2_5;Spring;costs_eur;gain_eur;0.733695;1.074033;68.312170;62.705070;73.919270
+pv2_5;Spring;costs_eur;gain_strategic_eur;0.807578;1.074033;75.191219;72.315181;78.067256
+pv2_5;Spring;costs_eur;gain_manipulation_eur;-0.073883;1.074033;-6.879047;-10.299926;-3.458168
+pv2_5;Summer;utility_eur;gain_eur;0.616246;0.446366;138.058599;132.739387;143.377811
+pv2_5;Summer;utility_eur;gain_strategic_eur;0.529137;0.446366;118.543287;115.571042;121.515531
+pv2_5;Summer;utility_eur;gain_manipulation_eur;0.087110;0.446366;19.515311;12.581794;26.448827
+pv2_5;Summer;costs_eur;gain_eur;0.616246;-4.257430;-14.474605;-15.177853;-13.771358
+pv2_5;Summer;costs_eur;gain_strategic_eur;0.529137;-4.257430;-12.428543;-12.687220;-12.169867
+pv2_5;Summer;costs_eur;gain_manipulation_eur;0.087110;-4.257430;-2.046062;-2.793961;-1.298163
+pv2_5;Autumn;utility_eur;gain_eur;0.786458;0.951535;82.651546;80.345360;84.957732
+pv2_5;Autumn;utility_eur;gain_strategic_eur;0.772028;0.951535;81.135000;78.774591;83.495409
+pv2_5;Autumn;utility_eur;gain_manipulation_eur;0.014430;0.951535;1.516549;0.825530;2.207568
+pv2_5;Autumn;costs_eur;gain_eur;0.786458;16.159969;4.866705;4.692047;5.041362
+pv2_5;Autumn;costs_eur;gain_strategic_eur;0.772028;16.159969;4.777407;4.615281;4.939533
+pv2_5;Autumn;costs_eur;gain_manipulation_eur;0.014430;16.159969;0.089298;0.047504;0.131092
+pv2_5;all weeks;utility_eur;gain_eur;0.683279;0.787756;86.737385;83.972937;89.501833
+pv2_5;all weeks;utility_eur;gain_strategic_eur;0.701056;0.787756;88.994041;86.837335;91.150747
+pv2_5;all weeks;utility_eur;gain_manipulation_eur;-0.017777;0.787756;-2.256654;-3.598397;-0.914911
+pv2_5;all weeks;costs_eur;gain_eur;0.683279;17.341327;3.940176;3.812559;4.067792
+pv2_5;all weeks;costs_eur;gain_strategic_eur;0.701056;17.341327;4.042688;3.957224;4.128152
+pv2_5;all weeks;costs_eur;gain_manipulation_eur;-0.017777;17.341327;-0.102512;-0.162872;-0.042151
+pv5;Winter;utility_eur;gain_eur;0.548825;0.815940;67.262934;59.943749;74.582119
+pv5;Winter;utility_eur;gain_strategic_eur;0.688013;0.815940;84.321470;78.822737;89.820204
+pv5;Winter;utility_eur;gain_manipulation_eur;-0.139187;0.815940;-17.058538;-21.515314;-12.601762
+pv5;Winter;costs_eur;gain_eur;0.548825;56.410959;0.972905;0.870687;1.075123
+pv5;Winter;costs_eur;gain_strategic_eur;0.688013;56.410959;1.219643;1.161111;1.278176
+pv5;Winter;costs_eur;gain_manipulation_eur;-0.139187;56.410959;-0.246738;-0.308069;-0.185407
+pv5;Spring;utility_eur;gain_eur;0.569375;0.863875;65.909444;58.284041;73.534848
+pv5;Spring;utility_eur;gain_strategic_eur;0.775464;0.863875;89.765820;87.205986;92.325654
+pv5;Spring;utility_eur;gain_manipulation_eur;-0.206089;0.863875;-23.856372;-32.713961;-14.998783
+pv5;Spring;costs_eur;gain_eur;0.569375;1.125117;50.605879;43.037420;58.174337
+pv5;Spring;costs_eur;gain_strategic_eur;0.775464;1.125117;68.923024;66.121958;71.724090
+pv5;Spring;costs_eur;gain_manipulation_eur;-0.206089;1.125117;-18.317142;-24.560975;-12.073309
+pv5;Summer;utility_eur;gain_eur;0.456418;0.403673;113.066060;103.325561;122.806560
+pv5;Summer;utility_eur;gain_strategic_eur;0.507415;0.403673;125.699488;120.002129;131.396847
+pv5;Summer;utility_eur;gain_manipulation_eur;-0.050998;0.403673;-12.633428;-27.187258;1.920403
+pv5;Summer;costs_eur;gain_eur;0.456418;-4.214738;-10.829088;-11.993325;-9.664851
+pv5;Summer;costs_eur;gain_strategic_eur;0.507415;-4.214738;-12.039075;-12.405714;-11.672437
+pv5;Summer;costs_eur;gain_manipulation_eur;-0.050998;-4.214738;1.209987;-0.158363;2.578338
+pv5;Autumn;utility_eur;gain_eur;0.761728;0.926446;82.220436;79.220608;85.220265
+pv5;Autumn;utility_eur;gain_strategic_eur;0.762634;0.926446;82.318214;80.056948;84.579480
+pv5;Autumn;utility_eur;gain_manipulation_eur;-0.000906;0.926446;-0.097775;-1.777848;1.582298
+pv5;Autumn;costs_eur;gain_eur;0.761728;16.185057;4.706367;4.372542;5.040193
+pv5;Autumn;costs_eur;gain_strategic_eur;0.762634;16.185057;4.711964;4.421772;5.002157
+pv5;Autumn;costs_eur;gain_manipulation_eur;-0.000906;16.185057;-0.005597;-0.101675;0.090482
+pv5;all weeks;utility_eur;gain_eur;0.584087;0.752484;77.621160;74.742475;80.499846
+pv5;all weeks;utility_eur;gain_strategic_eur;0.683382;0.752484;90.816806;89.358866;92.274745
+pv5;all weeks;utility_eur;gain_manipulation_eur;-0.099295;0.752484;-13.195644;-16.024797;-10.366491
+pv5;all weeks;costs_eur;gain_eur;0.584087;17.376599;3.361340;3.192226;3.530454
+pv5;all weeks;costs_eur;gain_strategic_eur;0.683382;17.376599;3.932770;3.853526;4.012014
+pv5;all weeks;costs_eur;gain_manipulation_eur;-0.099295;17.376599;-0.571430;-0.685986;-0.456874
+pv15;Winter;utility_eur;gain_eur;0.364112;0.749713;48.566889;38.044607;59.089172
+pv15;Winter;utility_eur;gain_strategic_eur;0.626265;0.749713;83.534060;78.018282;89.049838
+pv15;Winter;utility_eur;gain_manipulation_eur;-0.262153;0.749713;-34.967171;-42.122449;-27.811894
+pv15;Winter;costs_eur;gain_eur;0.364112;56.477187;0.644707;0.496101;0.793312
+pv15;Winter;costs_eur;gain_strategic_eur;0.626265;56.477187;1.108882;1.038149;1.179615
+pv15;Winter;costs_eur;gain_manipulation_eur;-0.262153;56.477187;-0.464176;-0.547957;-0.380394
+pv15;Spring;utility_eur;gain_eur;-0.016363;0.685222;-2.387947;-34.855945;30.080051
+pv15;Spring;utility_eur;gain_strategic_eur;0.675811;0.685222;98.626607;92.956338;104.296877
+pv15;Spring;utility_eur;gain_manipulation_eur;-0.692174;0.685222;-101.014554;-137.725735;-64.303373
+pv15;Spring;costs_eur;gain_eur;-0.016363;1.303770;-1.255033;-18.107279;15.597214
+pv15;Spring;costs_eur;gain_strategic_eur;0.675811;1.303770;51.835159;44.040115;59.630202
+pv15;Spring;costs_eur;gain_manipulation_eur;-0.692174;1.303770;-53.090191;-64.104556;-42.075826
+pv15;Summer;utility_eur;gain_eur;-0.199556;0.260995;-76.459537;-145.438376;-7.480697
+pv15;Summer;utility_eur;gain_strategic_eur;0.419196;0.260995;160.614534;139.621266;181.607801
+pv15;Summer;utility_eur;gain_manipulation_eur;-0.618752;0.260995;-237.074058;-325.650136;-148.497980
+pv15;Summer;costs_eur;gain_eur;-0.199556;-4.072060;4.900612;1.150202;8.651022
+pv15;Summer;costs_eur;gain_strategic_eur;0.419196;-4.072060;-10.294458;-11.076774;-9.512141
+pv15;Summer;costs_eur;gain_manipulation_eur;-0.618752;-4.072060;15.195069;11.525285;18.864852
+pv15;Autumn;utility_eur;gain_eur;0.532841;0.785765;67.811801;57.116024;78.507578
+pv15;Autumn;utility_eur;gain_strategic_eur;0.609795;0.785765;77.605255;72.703967;82.506544
+pv15;Autumn;utility_eur;gain_manipulation_eur;-0.076953;0.785765;-9.793451;-17.497726;-2.089175
+pv15;Autumn;costs_eur;gain_eur;0.532841;16.325739;3.263810;2.408659;4.118962
+pv15;Autumn;costs_eur;gain_strategic_eur;0.609795;16.325739;3.735173;3.156286;4.314061
+pv15;Autumn;costs_eur;gain_manipulation_eur;-0.076953;16.325739;-0.471363;-0.796058;-0.146667
+pv15;all weeks;utility_eur;gain_eur;0.170259;0.620424;27.442326;17.144550;37.740103
+pv15;all weeks;utility_eur;gain_strategic_eur;0.582767;0.620424;93.930482;90.868135;96.992829
+pv15;all weeks;utility_eur;gain_manipulation_eur;-0.412508;0.620424;-66.488153;-78.195199;-54.781108
+pv15;all weeks;costs_eur;gain_eur;0.170259;17.508659;0.972426;0.565702;1.379149
+pv15;all weeks;costs_eur;gain_strategic_eur;0.582767;17.508659;3.328450;3.171911;3.484988
+pv15;all weeks;costs_eur;gain_manipulation_eur;-0.412508;17.508659;-2.356024;-2.676839;-2.035209
+pv20;Winter;utility_eur;gain_eur;0.293153;0.724828;40.444535;27.046044;53.843026
+pv20;Winter;utility_eur;gain_strategic_eur;0.599106;0.724828;82.654944;73.476223;91.833664
+pv20;Winter;utility_eur;gain_manipulation_eur;-0.305953;0.724828;-42.210412;-51.506851;-32.913974
+pv20;Winter;costs_eur;gain_eur;0.293153;56.502071;0.518836;0.339519;0.698154
+pv20;Winter;costs_eur;gain_strategic_eur;0.599106;56.502071;1.060326;0.957613;1.163038
+pv20;Winter;costs_eur;gain_manipulation_eur;-0.305953;56.502071;-0.541490;-0.640504;-0.442475
+pv20;Spring;utility_eur;gain_eur;-0.292117;0.609525;-47.925400;-101.040489;5.189689
+pv20;Spring;utility_eur;gain_strategic_eur;0.609434;0.609525;99.985125;90.139705;109.830545
+pv20;Spring;utility_eur;gain_manipulation_eur;-0.901552;0.609525;-147.910526;-207.241296;-88.579756
+pv20;Spring;costs_eur;gain_eur;-0.292117;1.379466;-21.176108;-39.579905;-2.772310
+pv20;Spring;costs_eur;gain_strategic_eur;0.609434;1.379466;44.178990;34.789865;53.568114
+pv20;Spring;costs_eur;gain_manipulation_eur;-0.901552;1.379466;-65.355098;-76.976907;-53.733289
+pv20;Summer;utility_eur;gain_eur;-0.484947;0.195128;-248.527342;-404.972081;-92.082604
+pv20;Summer;utility_eur;gain_strategic_eur;0.384503;0.195128;197.051195;155.247577;238.854813
+pv20;Summer;utility_eur;gain_manipulation_eur;-0.869450;0.195128;-445.578531;-642.045261;-249.111800
+pv20;Summer;costs_eur;gain_eur;-0.484947;-4.006193;12.104942;7.150066;17.059819
+pv20;Summer;costs_eur;gain_strategic_eur;0.384503;-4.006193;-9.597710;-10.406792;-8.788628
+pv20;Summer;costs_eur;gain_manipulation_eur;-0.869450;-4.006193;21.702652;16.845388;26.559916
+pv20;Autumn;utility_eur;gain_eur;0.443785;0.725193;61.195392;44.095200;78.295584
+pv20;Autumn;utility_eur;gain_strategic_eur;0.565522;0.725193;77.982359;71.677641;84.287078
+pv20;Autumn;utility_eur;gain_manipulation_eur;-0.121738;0.725193;-16.786966;-29.746634;-3.827298
+pv20;Autumn;costs_eur;gain_eur;0.443785;16.386311;2.708264;1.543636;3.872892
+pv20;Autumn;costs_eur;gain_strategic_eur;0.565522;16.386311;3.451188;2.680884;4.221492
+pv20;Autumn;costs_eur;gain_manipulation_eur;-0.121738;16.386311;-0.742924;-1.217224;-0.268624
+pv20;all weeks;utility_eur;gain_eur;-0.010032;0.563668;-1.779719;-17.578355;14.018917
+pv20;all weeks;utility_eur;gain_strategic_eur;0.539641;0.563668;95.737371;90.420864;101.053878
+pv20;all weeks;utility_eur;gain_manipulation_eur;-0.549673;0.563668;-97.517090;-115.850361;-79.183820
+pv20;all weeks;costs_eur;gain_eur;-0.010032;17.565414;-0.057111;-0.560605;0.446384
+pv20;all weeks;costs_eur;gain_strategic_eur;0.539641;17.565414;3.072181;2.862131;3.282232
+pv20;all weeks;costs_eur;gain_manipulation_eur;-0.549673;17.565414;-3.129292;-3.540168;-2.718416

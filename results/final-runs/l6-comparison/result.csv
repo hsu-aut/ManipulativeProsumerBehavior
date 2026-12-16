@@ -1,0 +1,571 @@
+level;type;household;week;measure;mean;lower_bound;upper_bound;n_households
+type;Consumer with HP (ConsHP);;all;buy_eur;0.05647926;0.03028686;0.07863482;8
+type;Consumer with HP (ConsHP);;all;quantity_kwh;30.66513519;27.30979346;35.15342338;8
+type;Consumer with HP (ConsHP);;all;ct_kwh;0.20633227;0.11144455;0.28835551;8
+type;Consumer without HP (ConsOnly);;all;buy_eur;0.04452055;0.03343153;0.05619118;3
+type;Consumer without HP (ConsOnly);;all;quantity_kwh;20.03649497;19.77530820;20.41380180;3
+type;Consumer without HP (ConsOnly);;all;ct_kwh;0.22267970;0.16376922;0.28207890;3
+type;Prosumer PVHPB;;all;buy_eur;0.00895822;0.00643165;0.01111113;10
+type;Prosumer PVHPB;;all;quantity_kwh;0.67069109;0.20362129;1.53163978;10
+type;Prosumer PVHPB;;all;ct_kwh;3.91756944;2.81194248;4.87917285;10
+type;Prosumer PVHP;;all;buy_eur;0.01393917;0.00821174;0.01759478;6
+type;Prosumer PVHP;;all;quantity_kwh;1.80161720;0.98043016;3.29441385;6
+type;Prosumer PVHP;;all;ct_kwh;1.31691548;0.76706617;1.64804407;6
+type;Prosumer PVonly;;all;buy_eur;-0.00143927;-0.00259794;-0.00050469;6
+type;Prosumer PVonly;;all;quantity_kwh;0.51476511;0.47110498;0.58025332;6
+type;Prosumer PVonly;;all;ct_kwh;-0.30118766;-0.54962629;-0.10230023;6
+type;Consumer with HP (ConsHP);;winter;buy_eur;0.00000000;0.00000000;0.00000000;8
+type;Consumer with HP (ConsHP);;winter;quantity_kwh;10.90230576;0.74842712;25.62970124;8
+type;Consumer with HP (ConsHP);;winter;ct_kwh;0.00000000;0.00000000;0.00000000;8
+type;Consumer without HP (ConsOnly);;winter;buy_eur;0.00000000;0.00000000;0.00000000;3
+type;Consumer without HP (ConsOnly);;winter;quantity_kwh;0.32372677;0.14041090;0.60918340;3
+type;Consumer without HP (ConsOnly);;winter;ct_kwh;0.00000000;0.00000000;0.00000000;3
+type;Prosumer PVHPB;;winter;buy_eur;0.00000000;0.00000000;0.00000000;10
+type;Prosumer PVHPB;;winter;quantity_kwh;1.67160796;0.10015683;4.69511381;10
+type;Prosumer PVHPB;;winter;ct_kwh;0.00000000;0.00000000;0.00000000;10
+type;Prosumer PVHP;;winter;buy_eur;-0.00002792;-0.00006585;0.00000000;6
+type;Prosumer PVHP;;winter;quantity_kwh;2.64053950;0.07312132;7.60517920;6
+type;Prosumer PVHP;;winter;ct_kwh;-0.02380579;-0.06734097;0.00000000;6
+type;Prosumer PVonly;;winter;buy_eur;-0.00029910;-0.00049620;-0.00010156;6
+type;Prosumer PVonly;;winter;quantity_kwh;0.03597832;0.00204337;0.10132282;6
+type;Prosumer PVonly;;winter;ct_kwh;-8.07005148;-12.54077984;-3.26654227;6
+type;Consumer with HP (ConsHP);;spring;buy_eur;0.07286787;0.03898730;0.10042280;8
+type;Consumer with HP (ConsHP);;spring;quantity_kwh;52.36678709;51.77719181;52.94876937;8
+type;Consumer with HP (ConsHP);;spring;ct_kwh;0.14023862;0.07533769;0.19367204;8
+type;Consumer without HP (ConsOnly);;spring;buy_eur;0.03612517;0.03184990;0.04223600;3
+type;Consumer without HP (ConsOnly);;spring;quantity_kwh;29.87338260;29.52307590;30.19809890;3
+type;Consumer without HP (ConsOnly);;spring;ct_kwh;0.12089754;0.10788137;0.14126238;3
+type;Prosumer PVHPB;;spring;buy_eur;0.02708266;0.01930074;0.03397558;10
+type;Prosumer PVHPB;;spring;quantity_kwh;0.52081998;0.44627898;0.62134526;10
+type;Prosumer PVHPB;;spring;ct_kwh;5.63036740;4.13182720;6.78409574;10
+type;Prosumer PVHP;;spring;buy_eur;0.03055420;0.01670775;0.04118427;6
+type;Prosumer PVHP;;spring;quantity_kwh;1.30837087;1.18992758;1.46384210;6
+type;Prosumer PVHP;;spring;ct_kwh;2.45682840;1.40326316;3.23429829;6
+type;Prosumer PVonly;;spring;buy_eur;-0.00113085;-0.00339170;0.00089532;6
+type;Prosumer PVonly;;spring;quantity_kwh;0.18992003;0.16272225;0.22675170;6
+type;Prosumer PVonly;;spring;ct_kwh;-0.58300386;-1.84927177;0.58705978;6
+type;Consumer with HP (ConsHP);;summer;buy_eur;0.12346797;0.06558055;0.17406619;8
+type;Consumer with HP (ConsHP);;summer;quantity_kwh;37.35768207;36.67898374;38.07538912;8
+type;Consumer with HP (ConsHP);;summer;ct_kwh;0.33596485;0.17725502;0.47541049;8
+type;Consumer without HP (ConsOnly);;summer;buy_eur;0.11739883;0.08208190;0.15161450;3
+type;Consumer without HP (ConsOnly);;summer;quantity_kwh;35.66739863;35.33269410;35.87612760;3
+type;Consumer without HP (ConsOnly);;summer;ct_kwh;0.32910358;0.22932149;0.42260553;3
+type;Prosumer PVHPB;;summer;buy_eur;0.00000000;0.00000000;0.00000000;10
+type;Prosumer PVHPB;;summer;quantity_kwh;0.00000000;0.00000000;0.00000000;10
+type;Prosumer PVHPB;;summer;ct_kwh;nan;nan;nan;0
+type;Prosumer PVHP;;summer;buy_eur;0.00550658;0.00160205;0.01007835;6
+type;Prosumer PVHP;;summer;quantity_kwh;1.78380205;1.61512545;2.00182977;6
+type;Prosumer PVHP;;summer;ct_kwh;0.32867980;0.09487491;0.59512410;6
+type;Prosumer PVonly;;summer;buy_eur;-0.00439400;-0.01152725;0.00156038;6
+type;Prosumer PVonly;;summer;quantity_kwh;1.48686655;1.42870907;1.54106647;6
+type;Prosumer PVonly;;summer;ct_kwh;-0.29101960;-0.78270353;0.11286287;6
+type;Consumer with HP (ConsHP);;autumn;buy_eur;0.02958120;0.01589995;0.04090622;8
+type;Consumer with HP (ConsHP);;autumn;quantity_kwh;22.03376582;19.83855900;24.57454155;8
+type;Consumer with HP (ConsHP);;autumn;ct_kwh;0.14623002;0.07811381;0.20191151;8
+type;Consumer without HP (ConsOnly);;autumn;buy_eur;0.02455820;0.01735460;0.03091420;3
+type;Consumer without HP (ConsOnly);;autumn;quantity_kwh;14.28147187;13.76598810;15.05455070;3
+type;Consumer without HP (ConsOnly);;autumn;ct_kwh;0.17366952;0.11527810;0.22456942;3
+type;Prosumer PVHPB;;autumn;buy_eur;0.00875022;0.00605750;0.01108906;10
+type;Prosumer PVHPB;;autumn;quantity_kwh;0.49033643;0.25796950;0.81374987;10
+type;Prosumer PVHPB;;autumn;ct_kwh;3.13840838;2.09474656;4.24344017;10
+type;Prosumer PVHP;;autumn;buy_eur;0.01972380;0.01089607;0.02720963;6
+type;Prosumer PVHP;;autumn;quantity_kwh;1.47375637;1.03441223;2.11153280;6
+type;Prosumer PVHP;;autumn;ct_kwh;1.79479332;0.89119962;2.58500413;6
+type;Prosumer PVonly;;autumn;buy_eur;0.00006687;-0.00173368;0.00156725;6
+type;Prosumer PVonly;;autumn;quantity_kwh;0.34629555;0.25586435;0.48233550;6
+type;Prosumer PVonly;;autumn;ct_kwh;0.08933365;-0.45044564;0.57133774;6
+household;Consumer with HP (ConsHP);C01;all;buy_eur;0.08532142;nan;nan;1
+household;Consumer with HP (ConsHP);C01;all;quantity_kwh;26.67177493;nan;nan;1
+household;Consumer with HP (ConsHP);C01;all;ct_kwh;0.31989406;nan;nan;1
+household;Consumer with HP (ConsHP);C01;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C01;winter;quantity_kwh;0.27120660;nan;nan;1
+household;Consumer with HP (ConsHP);C01;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C01;spring;buy_eur;0.11832130;nan;nan;1
+household;Consumer with HP (ConsHP);C01;spring;quantity_kwh;51.79163420;nan;nan;1
+household;Consumer with HP (ConsHP);C01;spring;ct_kwh;0.22845639;nan;nan;1
+household;Consumer with HP (ConsHP);C01;summer;buy_eur;0.19112730;nan;nan;1
+household;Consumer with HP (ConsHP);C01;summer;quantity_kwh;36.09300170;nan;nan;1
+household;Consumer with HP (ConsHP);C01;summer;ct_kwh;0.52954116;nan;nan;1
+household;Consumer with HP (ConsHP);C01;autumn;buy_eur;0.03183710;nan;nan;1
+household;Consumer with HP (ConsHP);C01;autumn;quantity_kwh;18.53125720;nan;nan;1
+household;Consumer with HP (ConsHP);C01;autumn;ct_kwh;0.17180216;nan;nan;1
+household;Consumer with HP (ConsHP);C02;all;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C02;all;quantity_kwh;39.89630775;nan;nan;1
+household;Consumer with HP (ConsHP);C02;all;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C02;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C02;winter;quantity_kwh;40.39370590;nan;nan;1
+household;Consumer with HP (ConsHP);C02;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C02;spring;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C02;spring;quantity_kwh;53.61291980;nan;nan;1
+household;Consumer with HP (ConsHP);C02;spring;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C02;summer;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C02;summer;quantity_kwh;38.50626870;nan;nan;1
+household;Consumer with HP (ConsHP);C02;summer;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C02;autumn;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C02;autumn;quantity_kwh;27.07233660;nan;nan;1
+household;Consumer with HP (ConsHP);C02;autumn;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C03;all;buy_eur;0.04819515;nan;nan;1
+household;Consumer with HP (ConsHP);C03;all;quantity_kwh;29.22222863;nan;nan;1
+household;Consumer with HP (ConsHP);C03;all;ct_kwh;0.16492633;nan;nan;1
+household;Consumer with HP (ConsHP);C03;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C03;winter;quantity_kwh;2.62460530;nan;nan;1
+household;Consumer with HP (ConsHP);C03;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C03;spring;buy_eur;0.07031060;nan;nan;1
+household;Consumer with HP (ConsHP);C03;spring;quantity_kwh;53.02522530;nan;nan;1
+household;Consumer with HP (ConsHP);C03;spring;ct_kwh;0.13259840;nan;nan;1
+household;Consumer with HP (ConsHP);C03;summer;buy_eur;0.08645190;nan;nan;1
+household;Consumer with HP (ConsHP);C03;summer;quantity_kwh;37.93554280;nan;nan;1
+household;Consumer with HP (ConsHP);C03;summer;ct_kwh;0.22789156;nan;nan;1
+household;Consumer with HP (ConsHP);C03;autumn;buy_eur;0.03601810;nan;nan;1
+household;Consumer with HP (ConsHP);C03;autumn;quantity_kwh;23.30354110;nan;nan;1
+household;Consumer with HP (ConsHP);C03;autumn;ct_kwh;0.15456063;nan;nan;1
+household;Consumer with HP (ConsHP);C04;all;buy_eur;0.07518592;nan;nan;1
+household;Consumer with HP (ConsHP);C04;all;quantity_kwh;28.28281970;nan;nan;1
+household;Consumer with HP (ConsHP);C04;all;ct_kwh;0.26583603;nan;nan;1
+household;Consumer with HP (ConsHP);C04;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C04;winter;quantity_kwh;1.55269970;nan;nan;1
+household;Consumer with HP (ConsHP);C04;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C04;spring;buy_eur;0.09856810;nan;nan;1
+household;Consumer with HP (ConsHP);C04;spring;quantity_kwh;52.54831780;nan;nan;1
+household;Consumer with HP (ConsHP);C04;spring;ct_kwh;0.18757613;nan;nan;1
+household;Consumer with HP (ConsHP);C04;summer;buy_eur;0.15315100;nan;nan;1
+household;Consumer with HP (ConsHP);C04;summer;quantity_kwh;37.64529750;nan;nan;1
+household;Consumer with HP (ConsHP);C04;summer;ct_kwh;0.40682638;nan;nan;1
+household;Consumer with HP (ConsHP);C04;autumn;buy_eur;0.04902460;nan;nan;1
+household;Consumer with HP (ConsHP);C04;autumn;quantity_kwh;21.38496380;nan;nan;1
+household;Consumer with HP (ConsHP);C04;autumn;ct_kwh;0.22924799;nan;nan;1
+household;Consumer with HP (ConsHP);C05;all;buy_eur;0.08152347;nan;nan;1
+household;Consumer with HP (ConsHP);C05;all;quantity_kwh;27.55402715;nan;nan;1
+household;Consumer with HP (ConsHP);C05;all;ct_kwh;0.29586773;nan;nan;1
+household;Consumer with HP (ConsHP);C05;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C05;winter;quantity_kwh;0.72375250;nan;nan;1
+household;Consumer with HP (ConsHP);C05;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C05;spring;buy_eur;0.10015110;nan;nan;1
+household;Consumer with HP (ConsHP);C05;spring;quantity_kwh;52.21450280;nan;nan;1
+household;Consumer with HP (ConsHP);C05;spring;ct_kwh;0.19180705;nan;nan;1
+household;Consumer with HP (ConsHP);C05;summer;buy_eur;0.18036610;nan;nan;1
+household;Consumer with HP (ConsHP);C05;summer;quantity_kwh;36.91841650;nan;nan;1
+household;Consumer with HP (ConsHP);C05;summer;ct_kwh;0.48855319;nan;nan;1
+household;Consumer with HP (ConsHP);C05;autumn;buy_eur;0.04557670;nan;nan;1
+household;Consumer with HP (ConsHP);C05;autumn;quantity_kwh;20.35943680;nan;nan;1
+household;Consumer with HP (ConsHP);C05;autumn;ct_kwh;0.22386032;nan;nan;1
+household;Consumer with HP (ConsHP);C06;all;buy_eur;0.07982057;nan;nan;1
+household;Consumer with HP (ConsHP);C06;all;quantity_kwh;26.94002302;nan;nan;1
+household;Consumer with HP (ConsHP);C06;all;ct_kwh;0.29628993;nan;nan;1
+household;Consumer with HP (ConsHP);C06;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C06;winter;quantity_kwh;0.40394910;nan;nan;1
+household;Consumer with HP (ConsHP);C06;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C06;spring;buy_eur;0.10057280;nan;nan;1
+household;Consumer with HP (ConsHP);C06;spring;quantity_kwh;51.63409390;nan;nan;1
+household;Consumer with HP (ConsHP);C06;spring;ct_kwh;0.19477983;nan;nan;1
+household;Consumer with HP (ConsHP);C06;summer;buy_eur;0.18360390;nan;nan;1
+household;Consumer with HP (ConsHP);C06;summer;quantity_kwh;36.31356760;nan;nan;1
+household;Consumer with HP (ConsHP);C06;summer;ct_kwh;0.50560689;nan;nan;1
+household;Consumer with HP (ConsHP);C06;autumn;buy_eur;0.03510560;nan;nan;1
+household;Consumer with HP (ConsHP);C06;autumn;quantity_kwh;19.40848150;nan;nan;1
+household;Consumer with HP (ConsHP);C06;autumn;ct_kwh;0.18087762;nan;nan;1
+household;Consumer with HP (ConsHP);C07;all;buy_eur;0.08178755;nan;nan;1
+household;Consumer with HP (ConsHP);C07;all;quantity_kwh;26.56784968;nan;nan;1
+household;Consumer with HP (ConsHP);C07;all;ct_kwh;0.30784407;nan;nan;1
+household;Consumer with HP (ConsHP);C07;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C07;winter;quantity_kwh;0.24519190;nan;nan;1
+household;Consumer with HP (ConsHP);C07;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C07;spring;buy_eur;0.09501910;nan;nan;1
+household;Consumer with HP (ConsHP);C07;spring;quantity_kwh;50.89641070;nan;nan;1
+household;Consumer with HP (ConsHP);C07;spring;ct_kwh;0.18669116;nan;nan;1
+household;Consumer with HP (ConsHP);C07;summer;buy_eur;0.19304360;nan;nan;1
+household;Consumer with HP (ConsHP);C07;summer;quantity_kwh;36.47151890;nan;nan;1
+household;Consumer with HP (ConsHP);C07;summer;ct_kwh;0.52929959;nan;nan;1
+household;Consumer with HP (ConsHP);C07;autumn;buy_eur;0.03908750;nan;nan;1
+household;Consumer with HP (ConsHP);C07;autumn;quantity_kwh;18.65827720;nan;nan;1
+household;Consumer with HP (ConsHP);C07;autumn;ct_kwh;0.20949147;nan;nan;1
+household;Consumer with HP (ConsHP);C08;all;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C08;all;quantity_kwh;40.18605065;nan;nan;1
+household;Consumer with HP (ConsHP);C08;all;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C08;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C08;winter;quantity_kwh;41.00333510;nan;nan;1
+household;Consumer with HP (ConsHP);C08;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C08;spring;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C08;spring;quantity_kwh;53.21119220;nan;nan;1
+household;Consumer with HP (ConsHP);C08;spring;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C08;summer;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C08;summer;quantity_kwh;38.97784290;nan;nan;1
+household;Consumer with HP (ConsHP);C08;summer;ct_kwh;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C08;autumn;buy_eur;0.00000000;nan;nan;1
+household;Consumer with HP (ConsHP);C08;autumn;quantity_kwh;27.55183240;nan;nan;1
+household;Consumer with HP (ConsHP);C08;autumn;ct_kwh;0.00000000;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;all;buy_eur;0.03343153;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;all;quantity_kwh;20.41380180;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;all;ct_kwh;0.16376922;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;winter;quantity_kwh;0.60918340;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;spring;buy_eur;0.03428960;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;spring;quantity_kwh;30.19809890;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;spring;ct_kwh;0.11354887;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;summer;buy_eur;0.08208190;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;summer;quantity_kwh;35.79337420;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;summer;ct_kwh;0.22932149;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;autumn;buy_eur;0.01735460;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;autumn;quantity_kwh;15.05455070;nan;nan;1
+household;Consumer without HP (ConsOnly);C09;autumn;ct_kwh;0.11527810;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;all;buy_eur;0.04393895;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;all;quantity_kwh;19.77530820;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;all;ct_kwh;0.22219097;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;winter;quantity_kwh;0.22158600;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;spring;buy_eur;0.03184990;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;spring;quantity_kwh;29.52307590;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;spring;ct_kwh;0.10788137;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;summer;buy_eur;0.11850010;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;summer;quantity_kwh;35.33269410;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;summer;ct_kwh;0.33538371;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;autumn;buy_eur;0.02540580;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;autumn;quantity_kwh;14.02387680;nan;nan;1
+household;Consumer without HP (ConsOnly);C10;autumn;ct_kwh;0.18116103;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;all;buy_eur;0.05619118;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;all;quantity_kwh;19.92037490;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;all;ct_kwh;0.28207890;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;winter;buy_eur;0.00000000;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;winter;quantity_kwh;0.14041090;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;winter;ct_kwh;0.00000000;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;spring;buy_eur;0.04223600;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;spring;quantity_kwh;29.89897300;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;spring;ct_kwh;0.14126238;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;summer;buy_eur;0.15161450;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;summer;quantity_kwh;35.87612760;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;summer;ct_kwh;0.42260553;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;autumn;buy_eur;0.03091420;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;autumn;quantity_kwh;13.76598810;nan;nan;1
+household;Consumer without HP (ConsOnly);C11;autumn;ct_kwh;0.22456942;nan;nan;1
+household;Prosumer PVHPB;P01;all;buy_eur;0.01237398;nan;nan;1
+household;Prosumer PVHPB;P01;all;quantity_kwh;0.41522527;nan;nan;1
+household;Prosumer PVHPB;P01;all;ct_kwh;2.98006305;nan;nan;1
+household;Prosumer PVHPB;P01;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P01;winter;quantity_kwh;0.41461750;nan;nan;1
+household;Prosumer PVHPB;P01;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P01;spring;buy_eur;0.03926560;nan;nan;1
+household;Prosumer PVHPB;P01;spring;quantity_kwh;0.55650400;nan;nan;1
+household;Prosumer PVHPB;P01;spring;ct_kwh;7.05576240;nan;nan;1
+household;Prosumer PVHPB;P01;summer;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P01;summer;quantity_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P01;summer;ct_kwh;nan;nan;nan;1
+household;Prosumer PVHPB;P01;autumn;buy_eur;0.01023030;nan;nan;1
+household;Prosumer PVHPB;P01;autumn;quantity_kwh;0.68977960;nan;nan;1
+household;Prosumer PVHPB;P01;autumn;ct_kwh;1.48312591;nan;nan;1
+household;Prosumer PVHPB;P02;all;buy_eur;0.00889275;nan;nan;1
+household;Prosumer PVHPB;P02;all;quantity_kwh;0.27980375;nan;nan;1
+household;Prosumer PVHPB;P02;all;ct_kwh;3.17820973;nan;nan;1
+household;Prosumer PVHPB;P02;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P02;winter;quantity_kwh;0.20023140;nan;nan;1
+household;Prosumer PVHPB;P02;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P02;spring;buy_eur;0.02259480;nan;nan;1
+household;Prosumer PVHPB;P02;spring;quantity_kwh;0.49336760;nan;nan;1
+household;Prosumer PVHPB;P02;spring;ct_kwh;4.57970892;nan;nan;1
+household;Prosumer PVHPB;P02;summer;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P02;summer;quantity_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P02;summer;ct_kwh;nan;nan;nan;1
+household;Prosumer PVHPB;P02;autumn;buy_eur;0.01297620;nan;nan;1
+household;Prosumer PVHPB;P02;autumn;quantity_kwh;0.42561600;nan;nan;1
+household;Prosumer PVHPB;P02;autumn;ct_kwh;3.04880456;nan;nan;1
+household;Prosumer PVHPB;P03;all;buy_eur;0.00791605;nan;nan;1
+household;Prosumer PVHPB;P03;all;quantity_kwh;0.21745685;nan;nan;1
+household;Prosumer PVHPB;P03;all;ct_kwh;3.64028542;nan;nan;1
+household;Prosumer PVHPB;P03;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P03;winter;quantity_kwh;0.10190440;nan;nan;1
+household;Prosumer PVHPB;P03;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P03;spring;buy_eur;0.02059340;nan;nan;1
+household;Prosumer PVHPB;P03;spring;quantity_kwh;0.44392290;nan;nan;1
+household;Prosumer PVHPB;P03;spring;ct_kwh;4.63895870;nan;nan;1
+household;Prosumer PVHPB;P03;summer;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P03;summer;quantity_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P03;summer;ct_kwh;nan;nan;nan;1
+household;Prosumer PVHPB;P03;autumn;buy_eur;0.01107080;nan;nan;1
+household;Prosumer PVHPB;P03;autumn;quantity_kwh;0.32400010;nan;nan;1
+household;Prosumer PVHPB;P03;autumn;ct_kwh;3.41691253;nan;nan;1
+household;Prosumer PVHPB;P04;all;buy_eur;0.00681532;nan;nan;1
+household;Prosumer PVHPB;P04;all;quantity_kwh;0.13601190;nan;nan;1
+household;Prosumer PVHPB;P04;all;ct_kwh;5.01082993;nan;nan;1
+household;Prosumer PVHPB;P04;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P04;winter;quantity_kwh;0.03691180;nan;nan;1
+household;Prosumer PVHPB;P04;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P04;spring;buy_eur;0.02335520;nan;nan;1
+household;Prosumer PVHPB;P04;spring;quantity_kwh;0.36223770;nan;nan;1
+household;Prosumer PVHPB;P04;spring;ct_kwh;6.44747910;nan;nan;1
+household;Prosumer PVHPB;P04;summer;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P04;summer;quantity_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P04;summer;ct_kwh;nan;nan;nan;1
+household;Prosumer PVHPB;P04;autumn;buy_eur;0.00390610;nan;nan;1
+household;Prosumer PVHPB;P04;autumn;quantity_kwh;0.14489810;nan;nan;1
+household;Prosumer PVHPB;P04;autumn;ct_kwh;2.69575654;nan;nan;1
+household;Prosumer PVHPB;P05;all;buy_eur;0.00798425;nan;nan;1
+household;Prosumer PVHPB;P05;all;quantity_kwh;0.13915152;nan;nan;1
+household;Prosumer PVHPB;P05;all;ct_kwh;5.73780992;nan;nan;1
+household;Prosumer PVHPB;P05;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P05;winter;quantity_kwh;0.02041250;nan;nan;1
+household;Prosumer PVHPB;P05;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P05;spring;buy_eur;0.02496730;nan;nan;1
+household;Prosumer PVHPB;P05;spring;quantity_kwh;0.42457760;nan;nan;1
+household;Prosumer PVHPB;P05;spring;ct_kwh;5.88050335;nan;nan;1
+household;Prosumer PVHPB;P05;summer;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P05;summer;quantity_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P05;summer;ct_kwh;nan;nan;nan;1
+household;Prosumer PVHPB;P05;autumn;buy_eur;0.00696970;nan;nan;1
+household;Prosumer PVHPB;P05;autumn;quantity_kwh;0.11161600;nan;nan;1
+household;Prosumer PVHPB;P05;autumn;ct_kwh;6.24435565;nan;nan;1
+household;Prosumer PVHPB;P06;all;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P06;all;quantity_kwh;4.45447833;nan;nan;1
+household;Prosumer PVHPB;P06;all;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P06;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P06;winter;quantity_kwh;15.13108670;nan;nan;1
+household;Prosumer PVHPB;P06;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P06;spring;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P06;spring;quantity_kwh;0.91338060;nan;nan;1
+household;Prosumer PVHPB;P06;spring;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P06;summer;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P06;summer;quantity_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P06;summer;ct_kwh;nan;nan;nan;1
+household;Prosumer PVHPB;P06;autumn;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P06;autumn;quantity_kwh;1.77344600;nan;nan;1
+household;Prosumer PVHPB;P06;autumn;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P07;all;buy_eur;0.01356917;nan;nan;1
+household;Prosumer PVHPB;P07;all;quantity_kwh;0.41356600;nan;nan;1
+household;Prosumer PVHPB;P07;all;ct_kwh;3.28101802;nan;nan;1
+household;Prosumer PVHPB;P07;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P07;winter;quantity_kwh;0.51898170;nan;nan;1
+household;Prosumer PVHPB;P07;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P07;spring;buy_eur;0.04214980;nan;nan;1
+household;Prosumer PVHPB;P07;spring;quantity_kwh;0.51522570;nan;nan;1
+household;Prosumer PVHPB;P07;spring;ct_kwh;8.18084191;nan;nan;1
+household;Prosumer PVHPB;P07;summer;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P07;summer;quantity_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P07;summer;ct_kwh;nan;nan;nan;1
+household;Prosumer PVHPB;P07;autumn;buy_eur;0.01212690;nan;nan;1
+household;Prosumer PVHPB;P07;autumn;quantity_kwh;0.62005660;nan;nan;1
+household;Prosumer PVHPB;P07;autumn;ct_kwh;1.95577307;nan;nan;1
+household;Prosumer PVHPB;P08;all;buy_eur;0.01105067;nan;nan;1
+household;Prosumer PVHPB;P08;all;quantity_kwh;0.28543100;nan;nan;1
+household;Prosumer PVHPB;P08;all;ct_kwh;3.87157492;nan;nan;1
+household;Prosumer PVHPB;P08;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P08;winter;quantity_kwh;0.19976810;nan;nan;1
+household;Prosumer PVHPB;P08;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P08;spring;buy_eur;0.03279370;nan;nan;1
+household;Prosumer PVHPB;P08;spring;quantity_kwh;0.55059080;nan;nan;1
+household;Prosumer PVHPB;P08;spring;ct_kwh;5.95609298;nan;nan;1
+household;Prosumer PVHPB;P08;summer;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P08;summer;quantity_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P08;summer;ct_kwh;nan;nan;nan;1
+household;Prosumer PVHPB;P08;autumn;buy_eur;0.01140900;nan;nan;1
+household;Prosumer PVHPB;P08;autumn;quantity_kwh;0.39136510;nan;nan;1
+household;Prosumer PVHPB;P08;autumn;ct_kwh;2.91518074;nan;nan;1
+household;Prosumer PVHPB;P09;all;buy_eur;0.01307383;nan;nan;1
+household;Prosumer PVHPB;P09;all;quantity_kwh;0.22822737;nan;nan;1
+household;Prosumer PVHPB;P09;all;ct_kwh;5.72842105;nan;nan;1
+household;Prosumer PVHPB;P09;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P09;winter;quantity_kwh;0.06231890;nan;nan;1
+household;Prosumer PVHPB;P09;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P09;spring;buy_eur;0.03992660;nan;nan;1
+household;Prosumer PVHPB;P09;spring;quantity_kwh;0.54303030;nan;nan;1
+household;Prosumer PVHPB;P09;spring;ct_kwh;7.35255473;nan;nan;1
+household;Prosumer PVHPB;P09;summer;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P09;summer;quantity_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P09;summer;ct_kwh;nan;nan;nan;1
+household;Prosumer PVHPB;P09;autumn;buy_eur;0.01236870;nan;nan;1
+household;Prosumer PVHPB;P09;autumn;quantity_kwh;0.30756030;nan;nan;1
+household;Prosumer PVHPB;P09;autumn;ct_kwh;4.02155285;nan;nan;1
+household;Prosumer PVHPB;P10;all;buy_eur;0.00790617;nan;nan;1
+household;Prosumer PVHPB;P10;all;quantity_kwh;0.13755892;nan;nan;1
+household;Prosumer PVHPB;P10;all;ct_kwh;5.74748240;nan;nan;1
+household;Prosumer PVHPB;P10;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P10;winter;quantity_kwh;0.02984660;nan;nan;1
+household;Prosumer PVHPB;P10;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P10;spring;buy_eur;0.02518020;nan;nan;1
+household;Prosumer PVHPB;P10;spring;quantity_kwh;0.40536260;nan;nan;1
+household;Prosumer PVHPB;P10;spring;ct_kwh;6.21177188;nan;nan;1
+household;Prosumer PVHPB;P10;summer;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P10;summer;quantity_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHPB;P10;summer;ct_kwh;nan;nan;nan;1
+household;Prosumer PVHPB;P10;autumn;buy_eur;0.00644450;nan;nan;1
+household;Prosumer PVHPB;P10;autumn;quantity_kwh;0.11502650;nan;nan;1
+household;Prosumer PVHPB;P10;autumn;ct_kwh;5.60262200;nan;nan;1
+household;Prosumer PVHP;P11;all;buy_eur;0.01521342;nan;nan;1
+household;Prosumer PVHP;P11;all;quantity_kwh;0.88925072;nan;nan;1
+household;Prosumer PVHP;P11;all;ct_kwh;1.71081390;nan;nan;1
+household;Prosumer PVHP;P11;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHP;P11;winter;quantity_kwh;0.00363110;nan;nan;1
+household;Prosumer PVHP;P11;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHP;P11;spring;buy_eur;0.02863790;nan;nan;1
+household;Prosumer PVHP;P11;spring;quantity_kwh;1.13996540;nan;nan;1
+household;Prosumer PVHP;P11;spring;ct_kwh;2.51217274;nan;nan;1
+household;Prosumer PVHP;P11;summer;buy_eur;0.00876350;nan;nan;1
+household;Prosumer PVHP;P11;summer;quantity_kwh;1.50968300;nan;nan;1
+household;Prosumer PVHP;P11;summer;ct_kwh;0.58048610;nan;nan;1
+household;Prosumer PVHP;P11;autumn;buy_eur;0.02345230;nan;nan;1
+household;Prosumer PVHP;P11;autumn;quantity_kwh;0.90372340;nan;nan;1
+household;Prosumer PVHP;P11;autumn;ct_kwh;2.59507500;nan;nan;1
+household;Prosumer PVHP;P12;all;buy_eur;0.00002148;nan;nan;1
+household;Prosumer PVHP;P12;all;quantity_kwh;5.47992532;nan;nan;1
+household;Prosumer PVHP;P12;all;ct_kwh;0.00039188;nan;nan;1
+household;Prosumer PVHP;P12;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHP;P12;winter;quantity_kwh;15.00517450;nan;nan;1
+household;Prosumer PVHP;P12;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHP;P12;spring;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHP;P12;spring;quantity_kwh;1.66841740;nan;nan;1
+household;Prosumer PVHP;P12;spring;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHP;P12;summer;buy_eur;0.00008590;nan;nan;1
+household;Prosumer PVHP;P12;summer;quantity_kwh;2.26977710;nan;nan;1
+household;Prosumer PVHP;P12;summer;ct_kwh;0.00378451;nan;nan;1
+household;Prosumer PVHP;P12;autumn;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHP;P12;autumn;quantity_kwh;2.97633230;nan;nan;1
+household;Prosumer PVHP;P12;autumn;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHP;P13;all;buy_eur;0.01839150;nan;nan;1
+household;Prosumer PVHP;P13;all;quantity_kwh;1.30484347;nan;nan;1
+household;Prosumer PVHP;P13;all;ct_kwh;1.40947940;nan;nan;1
+household;Prosumer PVHP;P13;winter;buy_eur;-0.00005370;nan;nan;1
+household;Prosumer PVHP;P13;winter;quantity_kwh;0.43911270;nan;nan;1
+household;Prosumer PVHP;P13;winter;ct_kwh;-0.01222921;nan;nan;1
+household;Prosumer PVHP;P13;spring;buy_eur;0.04940390;nan;nan;1
+household;Prosumer PVHP;P13;spring;quantity_kwh;1.34436360;nan;nan;1
+household;Prosumer PVHP;P13;spring;ct_kwh;3.67489123;nan;nan;1
+household;Prosumer PVHP;P13;summer;buy_eur;0.00964410;nan;nan;1
+household;Prosumer PVHP;P13;summer;quantity_kwh;1.84748370;nan;nan;1
+household;Prosumer PVHP;P13;summer;ct_kwh;0.52201272;nan;nan;1
+household;Prosumer PVHP;P13;autumn;buy_eur;0.01457170;nan;nan;1
+household;Prosumer PVHP;P13;autumn;quantity_kwh;1.58841390;nan;nan;1
+household;Prosumer PVHP;P13;autumn;ct_kwh;0.91737424;nan;nan;1
+household;Prosumer PVHP;P14;all;buy_eur;0.01877710;nan;nan;1
+household;Prosumer PVHP;P14;all;quantity_kwh;1.11382000;nan;nan;1
+household;Prosumer PVHP;P14;all;ct_kwh;1.68582895;nan;nan;1
+household;Prosumer PVHP;P14;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHP;P14;winter;quantity_kwh;0.25758620;nan;nan;1
+household;Prosumer PVHP;P14;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHP;P14;spring;buy_eur;0.04026550;nan;nan;1
+household;Prosumer PVHP;P14;spring;quantity_kwh;1.27128090;nan;nan;1
+household;Prosumer PVHP;P14;spring;ct_kwh;3.16731731;nan;nan;1
+household;Prosumer PVHP;P14;summer;buy_eur;0.01401080;nan;nan;1
+household;Prosumer PVHP;P14;summer;quantity_kwh;1.67835030;nan;nan;1
+household;Prosumer PVHP;P14;summer;ct_kwh;0.83479593;nan;nan;1
+household;Prosumer PVHP;P14;autumn;buy_eur;0.02083210;nan;nan;1
+household;Prosumer PVHP;P14;autumn;quantity_kwh;1.24806260;nan;nan;1
+household;Prosumer PVHP;P14;autumn;ct_kwh;1.66915506;nan;nan;1
+household;Prosumer PVHP;P15;all;buy_eur;0.01560110;nan;nan;1
+household;Prosumer PVHP;P15;all;quantity_kwh;1.05346778;nan;nan;1
+household;Prosumer PVHP;P15;all;ct_kwh;1.48092807;nan;nan;1
+household;Prosumer PVHP;P15;winter;buy_eur;-0.00011380;nan;nan;1
+household;Prosumer PVHP;P15;winter;quantity_kwh;0.08713260;nan;nan;1
+household;Prosumer PVHP;P15;winter;ct_kwh;-0.13060554;nan;nan;1
+household;Prosumer PVHP;P15;spring;buy_eur;0.02999050;nan;nan;1
+household;Prosumer PVHP;P15;spring;quantity_kwh;1.26404200;nan;nan;1
+household;Prosumer PVHP;P15;spring;ct_kwh;2.37258730;nan;nan;1
+household;Prosumer PVHP;P15;summer;buy_eur;0.00039340;nan;nan;1
+household;Prosumer PVHP;P15;summer;quantity_kwh;1.76164850;nan;nan;1
+household;Prosumer PVHP;P15;summer;ct_kwh;0.02233136;nan;nan;1
+household;Prosumer PVHP;P15;autumn;buy_eur;0.03213430;nan;nan;1
+household;Prosumer PVHP;P15;autumn;quantity_kwh;1.10104800;nan;nan;1
+household;Prosumer PVHP;P15;autumn;ct_kwh;2.91851945;nan;nan;1
+household;Prosumer PVHP;P16;all;buy_eur;0.01563040;nan;nan;1
+household;Prosumer PVHP;P16;all;quantity_kwh;0.96839588;nan;nan;1
+household;Prosumer PVHP;P16;all;ct_kwh;1.61405066;nan;nan;1
+household;Prosumer PVHP;P16;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVHP;P16;winter;quantity_kwh;0.05059990;nan;nan;1
+household;Prosumer PVHP;P16;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVHP;P16;spring;buy_eur;0.03502740;nan;nan;1
+household;Prosumer PVHP;P16;spring;quantity_kwh;1.16215590;nan;nan;1
+household;Prosumer PVHP;P16;spring;ct_kwh;3.01400182;nan;nan;1
+household;Prosumer PVHP;P16;summer;buy_eur;0.00014180;nan;nan;1
+household;Prosumer PVHP;P16;summer;quantity_kwh;1.63586970;nan;nan;1
+household;Prosumer PVHP;P16;summer;ct_kwh;0.00866817;nan;nan;1
+household;Prosumer PVHP;P16;autumn;buy_eur;0.02735240;nan;nan;1
+household;Prosumer PVHP;P16;autumn;quantity_kwh;1.02495800;nan;nan;1
+household;Prosumer PVHP;P16;autumn;ct_kwh;2.66863618;nan;nan;1
+household;Prosumer PVonly;P17;all;buy_eur;-0.00391932;nan;nan;1
+household;Prosumer PVonly;P17;all;quantity_kwh;0.46436535;nan;nan;1
+household;Prosumer PVonly;P17;all;ct_kwh;-0.84401754;nan;nan;1
+household;Prosumer PVonly;P17;winter;buy_eur;-0.00008930;nan;nan;1
+household;Prosumer PVonly;P17;winter;quantity_kwh;0.00068830;nan;nan;1
+household;Prosumer PVonly;P17;winter;ct_kwh;-12.97399390;nan;nan;1
+household;Prosumer PVonly;P17;spring;buy_eur;0.00280280;nan;nan;1
+household;Prosumer PVonly;P17;spring;quantity_kwh;0.16397690;nan;nan;1
+household;Prosumer PVonly;P17;spring;ct_kwh;1.70926515;nan;nan;1
+household;Prosumer PVonly;P17;summer;buy_eur;-0.01893570;nan;nan;1
+household;Prosumer PVonly;P17;summer;quantity_kwh;1.45729160;nan;nan;1
+household;Prosumer PVonly;P17;summer;ct_kwh;-1.29937619;nan;nan;1
+household;Prosumer PVonly;P17;autumn;buy_eur;0.00054490;nan;nan;1
+household;Prosumer PVonly;P17;autumn;quantity_kwh;0.23550460;nan;nan;1
+household;Prosumer PVonly;P17;autumn;ct_kwh;0.23137552;nan;nan;1
+household;Prosumer PVonly;P18;all;buy_eur;0.00002965;nan;nan;1
+household;Prosumer PVonly;P18;all;quantity_kwh;0.67230865;nan;nan;1
+household;Prosumer PVonly;P18;all;ct_kwh;0.00441018;nan;nan;1
+household;Prosumer PVonly;P18;winter;buy_eur;0.00000000;nan;nan;1
+household;Prosumer PVonly;P18;winter;quantity_kwh;0.19811210;nan;nan;1
+household;Prosumer PVonly;P18;winter;ct_kwh;0.00000000;nan;nan;1
+household;Prosumer PVonly;P18;spring;buy_eur;0.00002580;nan;nan;1
+household;Prosumer PVonly;P18;spring;quantity_kwh;0.27504510;nan;nan;1
+household;Prosumer PVonly;P18;spring;ct_kwh;0.00938028;nan;nan;1
+household;Prosumer PVonly;P18;summer;buy_eur;0.00012510;nan;nan;1
+household;Prosumer PVonly;P18;summer;quantity_kwh;1.55033730;nan;nan;1
+household;Prosumer PVonly;P18;summer;ct_kwh;0.00806921;nan;nan;1
+household;Prosumer PVonly;P18;autumn;buy_eur;-0.00003230;nan;nan;1
+household;Prosumer PVonly;P18;autumn;quantity_kwh;0.66574010;nan;nan;1
+household;Prosumer PVonly;P18;autumn;ct_kwh;-0.00485174;nan;nan;1
+household;Prosumer PVonly;P19;all;buy_eur;-0.00141305;nan;nan;1
+household;Prosumer PVonly;P19;all;quantity_kwh;0.50498345;nan;nan;1
+household;Prosumer PVonly;P19;all;ct_kwh;-0.27982105;nan;nan;1
+household;Prosumer PVonly;P19;winter;buy_eur;-0.00059680;nan;nan;1
+household;Prosumer PVonly;P19;winter;quantity_kwh;0.00705680;nan;nan;1
+household;Prosumer PVonly;P19;winter;ct_kwh;-8.45709103;nan;nan;1
+household;Prosumer PVonly;P19;spring;buy_eur;-0.00608510;nan;nan;1
+household;Prosumer PVonly;P19;spring;quantity_kwh;0.18371200;nan;nan;1
+household;Prosumer PVonly;P19;spring;ct_kwh;-3.31230404;nan;nan;1
+household;Prosumer PVonly;P19;summer;buy_eur;-0.00061900;nan;nan;1
+household;Prosumer PVonly;P19;summer;quantity_kwh;1.54942910;nan;nan;1
+household;Prosumer PVonly;P19;summer;ct_kwh;-0.03995020;nan;nan;1
+household;Prosumer PVonly;P19;autumn;buy_eur;0.00164870;nan;nan;1
+household;Prosumer PVonly;P19;autumn;quantity_kwh;0.27973590;nan;nan;1
+household;Prosumer PVonly;P19;autumn;ct_kwh;0.58937734;nan;nan;1
+household;Prosumer PVonly;P20;all;buy_eur;-0.00033855;nan;nan;1
+household;Prosumer PVonly;P20;all;quantity_kwh;0.49518175;nan;nan;1
+household;Prosumer PVonly;P20;all;ct_kwh;-0.06836884;nan;nan;1
+household;Prosumer PVonly;P20;winter;buy_eur;-0.00058030;nan;nan;1
+household;Prosumer PVonly;P20;winter;quantity_kwh;0.00566820;nan;nan;1
+household;Prosumer PVonly;P20;winter;ct_kwh;-10.23781800;nan;nan;1
+household;Prosumer PVonly;P20;spring;buy_eur;-0.00232560;nan;nan;1
+household;Prosumer PVonly;P20;spring;quantity_kwh;0.19750670;nan;nan;1
+household;Prosumer PVonly;P20;spring;ct_kwh;-1.17747904;nan;nan;1
+household;Prosumer PVonly;P20;summer;buy_eur;0.00554710;nan;nan;1
+household;Prosumer PVonly;P20;summer;quantity_kwh;1.40618280;nan;nan;1
+household;Prosumer PVonly;P20;summer;ct_kwh;0.39447930;nan;nan;1
+household;Prosumer PVonly;P20;autumn;buy_eur;-0.00399540;nan;nan;1
+household;Prosumer PVonly;P20;autumn;quantity_kwh;0.37136930;nan;nan;1
+household;Prosumer PVonly;P20;autumn;ct_kwh;-1.07585630;nan;nan;1
+household;Prosumer PVonly;P21;all;buy_eur;-0.00207805;nan;nan;1
+household;Prosumer PVonly;P21;all;quantity_kwh;0.49771837;nan;nan;1
+household;Prosumer PVonly;P21;all;ct_kwh;-0.41751523;nan;nan;1
+household;Prosumer PVonly;P21;winter;buy_eur;-0.00000970;nan;nan;1
+household;Prosumer PVonly;P21;winter;quantity_kwh;0.00107260;nan;nan;1
+household;Prosumer PVonly;P21;winter;ct_kwh;-0.90434458;nan;nan;1
+household;Prosumer PVonly;P21;spring;buy_eur;-0.00031110;nan;nan;1
+household;Prosumer PVonly;P21;spring;quantity_kwh;0.14538820;nan;nan;1
+household;Prosumer PVonly;P21;spring;ct_kwh;-0.21397885;nan;nan;1
+household;Prosumer PVonly;P21;summer;buy_eur;-0.01076730;nan;nan;1
+household;Prosumer PVonly;P21;summer;quantity_kwh;1.56994450;nan;nan;1
+household;Prosumer PVonly;P21;summer;ct_kwh;-0.68583953;nan;nan;1
+household;Prosumer PVonly;P21;autumn;buy_eur;0.00277590;nan;nan;1
+household;Prosumer PVonly;P21;autumn;quantity_kwh;0.27446820;nan;nan;1
+household;Prosumer PVonly;P21;autumn;ct_kwh;1.01137400;nan;nan;1
+household;Prosumer PVonly;P22;all;buy_eur;-0.00091630;nan;nan;1
+household;Prosumer PVonly;P22;all;quantity_kwh;0.45403310;nan;nan;1
+household;Prosumer PVonly;P22;all;ct_kwh;-0.20181348;nan;nan;1
+household;Prosumer PVonly;P22;winter;buy_eur;-0.00051850;nan;nan;1
+household;Prosumer PVonly;P22;winter;quantity_kwh;0.00327190;nan;nan;1
+household;Prosumer PVonly;P22;winter;ct_kwh;-15.84706134;nan;nan;1
+household;Prosumer PVonly;P22;spring;buy_eur;-0.00089190;nan;nan;1
+household;Prosumer PVonly;P22;spring;quantity_kwh;0.17389130;nan;nan;1
+household;Prosumer PVonly;P22;spring;ct_kwh;-0.51290663;nan;nan;1
+household;Prosumer PVonly;P22;summer;buy_eur;-0.00171420;nan;nan;1
+household;Prosumer PVonly;P22;summer;quantity_kwh;1.38801400;nan;nan;1
+household;Prosumer PVonly;P22;summer;ct_kwh;-0.12350020;nan;nan;1
+household;Prosumer PVonly;P22;autumn;buy_eur;-0.00054060;nan;nan;1
+household;Prosumer PVonly;P22;autumn;quantity_kwh;0.25095520;nan;nan;1
+household;Prosumer PVonly;P22;autumn;ct_kwh;-0.21541693;nan;nan;1
